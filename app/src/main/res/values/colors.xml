@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background - white/light theme -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="surface_variant">#BDBDBD</color>
+
+    <!-- Text - dark for light background -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#424242</color>
+    <color name="text_hint">#757575</color>
+
+    <!-- Accent colors - darker/bolder for white background -->
+    <color name="solar">#E65100</color>
+    <color name="solar_light">#FF9800</color>
+    <color name="grid">#0D47A1</color>
+    <color name="battery">#E65100</color>
+    <color name="consumption">#B71C1C</color>
+
+    <!-- Status -->
+    <color name="status_ok">#1B5E20</color>
+    <color name="status_warning">#E65100</color>
+    <color name="status_error">#B71C1C</color>
+
+    <!-- Custom view colors -->
+    <color name="arc_background">#E0E0E0</color>
+    <color name="arc_progress">#FFC107</color>
+    <color name="sun_outer">#FFB300</color>
+    <color name="sun_core">#FFEB3B</color>
+    <color name="arc_time_text">#9E9E9E</color>
+    <color name="arc_label">#757575</color>
+    <color name="arc_power">#E65100</color>
+
+    <color name="appliance_border_inactive">#BDBDBD</color>
+    <color name="appliance_border_active">#2E7D32</color>
+    <color name="appliance_icon_inactive">#616161</color>
+    <color name="appliance_icon_active">#2E7D32</color>
+    <color name="appliance_text">#616161</color>
+    <color name="appliance_text_active">#2E7D32</color>
+
+    <!-- Dialog -->
+    <color name="dialog_background">#FFFFFF</color>
+    <color name="dialog_title">#212121</color>
+    <color name="dialog_label">#424242</color>
+    <color name="dialog_input_text">#212121</color>
+    <color name="dialog_input_hint">#9E9E9E</color>
+    <color name="edit_text_bg">#F5F5F5</color>
+    <color name="edit_text_bg_focused">#FFFFFF</color>
+    <color name="edit_text_border">#BDBDBD</color>
+</resources>

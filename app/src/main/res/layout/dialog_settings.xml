@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/dialog_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/dialog_title"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Token ID -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_token"
+        android:textSize="16sp"
+        android:textColor="@color/dialog_label"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/edit_token"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="text"
+        android:textSize="18sp"
+        android:textColor="@color/dialog_input_text"
+        android:textColorHint="@color/dialog_input_hint"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_background"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:nextFocusDown="@id/edit_serial"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Serial Number -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_serial"
+        android:textSize="16sp"
+        android:textColor="@color/dialog_label"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/edit_serial"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="text"
+        android:textSize="18sp"
+        android:textColor="@color/dialog_input_text"
+        android:textColorHint="@color/dialog_input_hint"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_background"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:nextFocusUp="@id/edit_token"
+        android:nextFocusDown="@id/edit_location"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Location -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_location"
+        android:textSize="16sp"
+        android:textColor="@color/dialog_label"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/edit_location"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="text"
+        android:textSize="18sp"
+        android:textColor="@color/dialog_input_text"
+        android:textColorHint="@color/dialog_input_hint"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_background"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:nextFocusUp="@id/edit_serial"
+        android:nextFocusDown="@id/switch_dark_mode"
+        android:hint="@string/settings_location_hint"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Dark Mode Toggle -->
+    <Switch
+        android:id="@+id/switch_dark_mode"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/settings_dark_mode"
+        android:textSize="16sp"
+        android:textColor="@color/dialog_label"
+        android:focusable="true"
+        android:nextFocusUp="@id/edit_location"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/settings_cancel"
+            android:textSize="16sp"
+            android:focusable="true"
+            android:layout_marginEnd="16dp" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/settings_save"
+            android:textSize="16sp"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+</LinearLayout>

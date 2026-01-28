@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background - true black for OLED -->
+    <color name="background">#000000</color>
+    <color name="surface">#121212</color>
+    <color name="surface_variant">#333333</color>
+
+    <!-- Text - light for dark background -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#666666</color>
+
+    <!-- Accent colors - same as light theme -->
+    <color name="solar">#E65100</color>
+    <color name="solar_light">#FF9800</color>
+    <color name="grid">#0D47A1</color>
+    <color name="battery">#E65100</color>
+    <color name="consumption">#B71C1C</color>
+
+    <!-- Status -->
+    <color name="status_ok">#1B5E20</color>
+    <color name="status_warning">#E65100</color>
+    <color name="status_error">#B71C1C</color>
+
+    <!-- Custom view colors -->
+    <color name="arc_background">#333333</color>
+    <color name="arc_progress">#FFC107</color>
+    <color name="sun_outer">#FFB300</color>
+    <color name="sun_core">#FFEB3B</color>
+    <color name="arc_time_text">#888888</color>
+    <color name="arc_label">#999999</color>
+    <color name="arc_power">#FF9800</color>
+
+    <color name="appliance_border_inactive">#555555</color>
+    <color name="appliance_border_active">#66BB6A</color>
+    <color name="appliance_icon_inactive">#888888</color>
+    <color name="appliance_icon_active">#66BB6A</color>
+    <color name="appliance_text">#888888</color>
+    <color name="appliance_text_active">#66BB6A</color>
+
+    <!-- Dialog -->
+    <color name="dialog_background">#1E1E1E</color>
+    <color name="dialog_title">#FFFFFF</color>
+    <color name="dialog_label">#B0B0B0</color>
+    <color name="dialog_input_text">#FFFFFF</color>
+    <color name="dialog_input_hint">#666666</color>
+    <color name="edit_text_bg">#2A2A2A</color>
+    <color name="edit_text_bg_focused">#1E1E1E</color>
+    <color name="edit_text_border">#555555</color>
+</resources>

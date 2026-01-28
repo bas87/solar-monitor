@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Solární Monitor</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_token">Token ID</string>
+    <string name="settings_serial">Sériové číslo</string>
+    <string name="settings_location">Lokalita</string>
+    <string name="settings_location_hint">Tišnov</string>
+    <string name="settings_save">Uložit</string>
+    <string name="settings_cancel">Zrušit</string>
+    <string name="settings_error_empty">Vyplňte Token ID a Sériové číslo</string>
+
+    <!-- Dashboard -->
+    <string name="menu_hint">Stiskněte MENU pro nastavení</string>
+    <string name="loading">Připojování...</string>
+    <string name="fv_power">FV VÝKON</string>
+    <string name="today">DNES</string>
+    <string name="total">CELKEM</string>
+    <string name="grid">SÍŤ</string>
+    <string name="consumption">SPOTŘEBA</string>
+    <string name="battery">BATERIE</string>
+    <string name="last_update">AKTUALIZACE</string>
+    <string name="selling">Prodej</string>
+    <string name="buying">Nákup</string>
+<string name="inverter_status">STŘÍDAČ</string>
+
+    <!-- Appliances -->
+    <string name="appliance_light">Světlo</string>
+    <string name="appliance_tv">TV</string>
+    <string name="appliance_dishwasher">Myčka</string>
+    <string name="appliance_washing">Pračka</string>
+    <string name="appliance_car">Auto</string>
+
+    <!-- Settings -->
+    <string name="settings_dark_mode">OLED tmavý režim</string>
+</resources>

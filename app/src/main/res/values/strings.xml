@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Solar Monitor</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_token">Token ID</string>
+    <string name="settings_serial">Serial Number</string>
+    <string name="settings_location">Location</string>
+    <string name="settings_location_hint">Tišnov</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_error_empty">Please fill in Token ID and Serial Number</string>
+
+    <!-- Dashboard -->
+    <string name="menu_hint">Press MENU for settings</string>
+    <string name="loading">Connecting...</string>
+    <string name="fv_power">PV POWER</string>
+    <string name="today">TODAY</string>
+    <string name="total">TOTAL</string>
+    <string name="grid">GRID</string>
+    <string name="consumption">CONSUMPTION</string>
+    <string name="battery">BATTERY</string>
+    <string name="last_update">UPDATED</string>
+    <string name="selling">Selling</string>
+    <string name="buying">Buying</string>
+<string name="inverter_status">INVERTER</string>
+
+    <!-- Appliances -->
+    <string name="appliance_light">Light</string>
+    <string name="appliance_tv">TV</string>
+    <string name="appliance_dishwasher">Dishwasher</string>
+    <string name="appliance_washing">Washing</string>
+    <string name="appliance_car">Car</string>
+
+    <!-- Settings -->
+    <string name="settings_dark_mode">OLED Dark Mode</string>
+</resources>
