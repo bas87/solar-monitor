@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="app/src/main/res/drawable/ic_launcher.png" width="120" alt="SolarMonitor icon" />
+  <img src="docs/icon.svg" width="120" alt="SolarMonitor icon" />
 </p>
 
 <h1 align="center">SolarMonitor for Android TV</h1>
