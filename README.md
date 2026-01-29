@@ -90,7 +90,14 @@ APK output: `app\build\outputs\apk\debug\app-debug.apk`
 
 ## Installing on Chromecast / Android TV
 
-### Option 1: USB drive (no computer needed after build)
+### Option 1: Download directly on TV (easiest)
+
+1. [Enable Developer Mode](#enable-developer-mode-on-chromecast-with-google-tv) on your TV to allow installing apps from unknown sources
+2. Open the **Downloader** app on your TV (free on Play Store)
+3. Enter the URL of the [prebuilt APK](https://github.com/bas87/solar-monitor/raw/main/app/build/outputs/apk/debug/app-debug.apk) from this repo
+4. Once downloaded, select **Install**
+
+### Option 2: USB drive (no computer needed after build)
 
 1. Copy `app-debug.apk` to a USB drive
 2. Plug the USB drive into your Chromecast/Android TV
