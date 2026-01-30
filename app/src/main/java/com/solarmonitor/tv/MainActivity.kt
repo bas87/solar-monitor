@@ -115,32 +115,45 @@ class MainActivity : AppCompatActivity() {
     private fun getLatitude(): Double = prefs.getFloat(KEY_LATITUDE, DEFAULT_LATITUDE.toFloat()).toDouble()
     private fun getLongitude(): Double = prefs.getFloat(KEY_LONGITUDE, DEFAULT_LONGITUDE.toFloat()).toDouble()
 
-    private fun saveSettings(token: String, serial: String, location: String) {
-        val coords = getCoordinatesForLocation(location)
+    private fun saveSettings(token: String, serial: String, location: String, onComplete: () -> Unit) {
         prefs.edit().apply {
             putString(KEY_TOKEN, token)
             putString(KEY_SERIAL, serial)
             putString(KEY_LOCATION, location)
-            putFloat(KEY_LATITUDE, coords.first.toFloat())
-            putFloat(KEY_LONGITUDE, coords.second.toFloat())
             apply()
+        }
+        // Geocode location in background, then save coordinates
+        thread {
+            val coords = geocodeLocation(location)
+            prefs.edit().apply {
+                putFloat(KEY_LATITUDE, coords.first.toFloat())
+                putFloat(KEY_LONGITUDE, coords.second.toFloat())
+                apply()
+            }
+            handler.post { onComplete() }
         }
     }
 
-    private fun getCoordinatesForLocation(location: String): Pair<Double, Double> {
-        return when (location.lowercase().trim()) {
-            "tišnov", "tisnov" -> Pair(49.35, 16.42)
-            "brno" -> Pair(49.20, 16.61)
-            "praha", "prague" -> Pair(50.08, 14.44)
-            "ostrava" -> Pair(49.82, 18.26)
-            "olomouc" -> Pair(49.59, 17.25)
-            "plzeň", "plzen" -> Pair(49.74, 13.38)
-            "liberec" -> Pair(50.77, 15.06)
-            "hradec králové", "hradec kralove" -> Pair(50.21, 15.83)
-            "české budějovice", "ceske budejovice" -> Pair(48.97, 14.47)
-            "pardubice" -> Pair(50.04, 15.78)
-            "zlín", "zlin" -> Pair(49.22, 17.66)
-            else -> Pair(DEFAULT_LATITUDE, DEFAULT_LONGITUDE)
+    private fun geocodeLocation(location: String): Pair<Double, Double> {
+        return try {
+            val encoded = java.net.URLEncoder.encode(location.trim(), "UTF-8")
+            val url = URL("https://nominatim.openstreetmap.org/search?q=$encoded&format=json&limit=1")
+            val connection = url.openConnection() as HttpURLConnection
+            connection.requestMethod = "GET"
+            connection.setRequestProperty("User-Agent", "SolarMonitor-AndroidTV/1.0")
+            connection.connectTimeout = 10000
+            connection.readTimeout = 10000
+
+            val response = connection.inputStream.bufferedReader().readText()
+            val results = org.json.JSONArray(response)
+            if (results.length() > 0) {
+                val first = results.getJSONObject(0)
+                Pair(first.getDouble("lat"), first.getDouble("lon"))
+            } else {
+                Pair(DEFAULT_LATITUDE, DEFAULT_LONGITUDE)
+            }
+        } catch (e: Exception) {
+            Pair(DEFAULT_LATITUDE, DEFAULT_LONGITUDE)
         }
     }
 
@@ -177,14 +190,16 @@ class MainActivity : AppCompatActivity() {
 
             val darkModeChanged = switchDarkMode.isChecked != prefs.getBoolean(KEY_DARK_MODE, false)
             prefs.edit().putBoolean(KEY_DARK_MODE, switchDarkMode.isChecked).apply()
-            saveSettings(token, serial, location)
             dialog.dismiss()
 
-            if (darkModeChanged) {
-                applyDarkMode()
-                recreate()
-            } else {
-                startDataRefresh()
+            saveSettings(token, serial, location) {
+                if (darkModeChanged) {
+                    applyDarkMode()
+                    recreate()
+                } else {
+                    updateSunArc()
+                    startDataRefresh()
+                }
             }
         }
 

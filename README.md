@@ -172,6 +172,10 @@ app/src/main/res/
 └── values-cs/                   # Czech translations
 ```
 
+## Known limitations
+
+- **Screen size handling** — The app layout uses weighted columns that adapt to screen width, but the custom views (`SunArcView`, `ApplianceIndicatorsView`) use hardcoded pixel dimensions for text, icons, and spacing. There are no alternative layout resources for different screen sizes. The UI is designed for typical Android TV displays (40"–65") and may not scale well on significantly smaller or larger screens.
+
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details. Solax Cloud API usage is subject to Solax's terms of service.
