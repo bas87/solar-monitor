@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <img src="docs/Gemini_Generated_Image_ndmra3ndmra3ndmr.png" width="800" alt="SolarMonitor overview"  style="border-radius: 12px; margin-top: 24px;" />
+  <img src="docs/Gemini_Generated_Image_zaz1eqzaz1eqzaz1.png" width="800" alt="SolarMonitor overview"  style="border-radius: 12px; margin-top: 24px;" />
 </p>
 
 ## Features
